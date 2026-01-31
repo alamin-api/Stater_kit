@@ -10,7 +10,7 @@
                     <div align="middle">
                         <img src="{{ asset('backend/assets/icon/delete-icon.png') }}" alt="">
                     </div>
-                    <br>
+                    <br> 
                     <h5 style="color: black">Do you want to Delete?</h5>
                     <div></div>
                     <div class="text-muted">You won't be able to recover it!!</div>

@@ -1,4 +1,4 @@
-# PHP / Laravel
+# Laravel
 /vendor
 /node_modules
 
@@ -44,3 +44,6 @@ pnpm-debug.log
 # Homestead
 Homestead.json
 Homestead.yaml
+
+# Firebase / Google credentials (do NOT push)
+storage/app/firebase
